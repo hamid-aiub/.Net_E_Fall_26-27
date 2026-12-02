@@ -1,4 +1,5 @@
 using IntroToWebApi_E.EF;
+using IntroToWebApi_E.Mapper;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -10,6 +11,8 @@ builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 builder.Services.AddDbContext<AppDbContext>(options =>
      options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+
+builder.Services.AddAutoMapper(cfg => { }, typeof(ProgramMapper).Assembly);
 
 builder.Services.AddDistributedMemoryCache();
 builder.Services.AddSession(options =>

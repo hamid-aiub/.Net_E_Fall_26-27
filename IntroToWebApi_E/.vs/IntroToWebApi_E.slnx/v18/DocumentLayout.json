@@ -3,44 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|c:\\users\\teacher\\source\\repos\\introtowebapi_e\\introtowebapi_e\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|solutionrelative:introtowebapi_e\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|c:\\users\\teacher\\source\\repos\\introtowebapi_e\\introtowebapi_e\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|solutionrelative:introtowebapi_e\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|c:\\users\\teacher\\source\\repos\\introtowebapi_e\\introtowebapi_e\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|solutionrelative:introtowebapi_e\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|c:\\users\\teacher\\source\\repos\\introtowebapi_e\\introtowebapi_e\\guard\\sessionauthorizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|solutionrelative:introtowebapi_e\\guard\\sessionauthorizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|c:\\users\\teacher\\source\\repos\\introtowebapi_e\\introtowebapi_e\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|solutionrelative:introtowebapi_e\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|c:\\users\\teacher\\source\\repos\\introtowebapi_e\\introtowebapi_e\\migrations\\20261125051342_makeemailunique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|solutionrelative:introtowebapi_e\\migrations\\20261125051342_makeemailunique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|c:\\users\\teacher\\source\\repos\\introtowebapi_e\\introtowebapi_e\\mapper\\programmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|solutionrelative:introtowebapi_e\\mapper\\programmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|c:\\users\\teacher\\source\\repos\\introtowebapi_e\\introtowebapi_e\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|solutionrelative:introtowebapi_e\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|c:\\users\\teacher\\source\\repos\\introtowebapi_e\\introtowebapi_e\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|solutionrelative:introtowebapi_e\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|c:\\users\\teacher\\source\\repos\\introtowebapi_e\\introtowebapi_e\\dtos\\profiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|solutionrelative:introtowebapi_e\\dtos\\profiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|c:\\users\\teacher\\source\\repos\\introtowebapi_e\\introtowebapi_e\\model\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|solutionrelative:introtowebapi_e\\model\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|c:\\users\\teacher\\source\\repos\\introtowebapi_e\\introtowebapi_e\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|solutionrelative:introtowebapi_e\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|c:\\users\\teacher\\source\\repos\\introtowebapi_e\\introtowebapi_e\\migrations\\20261202050626_userprofileadded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|solutionrelative:introtowebapi_e\\migrations\\20261202050626_userprofileadded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|c:\\users\\teacher\\source\\repos\\introtowebapi_e\\introtowebapi_e\\ef\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|solutionrelative:introtowebapi_e\\ef\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|c:\\users\\teacher\\source\\repos\\introtowebapi_e\\introtowebapi_e\\migrations\\20261123050503_addcolumnstouser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|solutionrelative:introtowebapi_e\\migrations\\20261123050503_addcolumnstouser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|c:\\users\\teacher\\source\\repos\\introtowebapi_e\\introtowebapi_e\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|solutionrelative:introtowebapi_e\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|c:\\users\\teacher\\source\\repos\\introtowebapi_e\\introtowebapi_e\\migrations\\20261123045338_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9338DC6A-7B8C-D2C7-4104-83FF1B9CE13C}|IntroToWebApi_E\\IntroToWebApi_E.csproj|solutionrelative:introtowebapi_e\\migrations\\20261123045338_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,54 +54,54 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "SessionAuthorizer.cs",
-              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Guard\\SessionAuthorizer.cs",
-              "RelativeDocumentMoniker": "IntroToWebApi_E\\Guard\\SessionAuthorizer.cs",
-              "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Guard\\SessionAuthorizer.cs",
-              "RelativeToolTip": "IntroToWebApi_E\\Guard\\SessionAuthorizer.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T05:35:22.45Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "20261125051342_MakeEmailUnique.cs",
-              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Migrations\\20261125051342_MakeEmailUnique.cs",
-              "RelativeDocumentMoniker": "IntroToWebApi_E\\Migrations\\20261125051342_MakeEmailUnique.cs",
-              "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Migrations\\20261125051342_MakeEmailUnique.cs",
-              "RelativeToolTip": "IntroToWebApi_E\\Migrations\\20261125051342_MakeEmailUnique.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T05:13:57.339Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Model\\User.cs",
-              "RelativeDocumentMoniker": "IntroToWebApi_E\\Model\\User.cs",
-              "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Model\\User.cs",
-              "RelativeToolTip": "IntroToWebApi_E\\Model\\User.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAAAA4AAAA9AAAAAAAAAA==",
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "IntroToWebApi_E\\DTOs\\UserDto.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "IntroToWebApi_E\\DTOs\\UserDto.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T04:41:20.42Z",
+              "WhenOpened": "2026-12-02T05:12:35.822Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\appsettings.json",
-              "RelativeDocumentMoniker": "IntroToWebApi_E\\appsettings.json",
-              "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\appsettings.json",
-              "RelativeToolTip": "IntroToWebApi_E\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-23T04:40:38.992Z",
+              "Title": "ProfileDto.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\DTOs\\ProfileDto.cs",
+              "RelativeDocumentMoniker": "IntroToWebApi_E\\DTOs\\ProfileDto.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\DTOs\\ProfileDto.cs",
+              "RelativeToolTip": "IntroToWebApi_E\\DTOs\\ProfileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T05:12:44.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProgramMapper.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Mapper\\ProgramMapper.cs",
+              "RelativeDocumentMoniker": "IntroToWebApi_E\\Mapper\\ProgramMapper.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Mapper\\ProgramMapper.cs",
+              "RelativeToolTip": "IntroToWebApi_E\\Mapper\\ProgramMapper.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T05:00:34.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "IntroToWebApi_E\\Controllers\\ProfileController.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "IntroToWebApi_E\\Controllers\\ProfileController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwCYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T05:15:25.618Z",
               "EditorCaption": ""
             },
             {
@@ -112,73 +112,75 @@
               "RelativeDocumentMoniker": "IntroToWebApi_E\\Controllers\\UserController.cs",
               "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Controllers\\UserController.cs",
               "RelativeToolTip": "IntroToWebApi_E\\Controllers\\UserController.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBMAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwDAAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T05:22:55.68Z",
+              "WhenOpened": "2026-12-02T05:15:32.844Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Program.cs",
-              "RelativeDocumentMoniker": "IntroToWebApi_E\\Program.cs",
-              "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Program.cs",
-              "RelativeToolTip": "IntroToWebApi_E\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Model\\User.cs",
+              "RelativeDocumentMoniker": "IntroToWebApi_E\\Model\\User.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Model\\User.cs",
+              "RelativeToolTip": "IntroToWebApi_E\\Model\\User.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwBUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T04:47:32.854Z",
+              "WhenOpened": "2026-12-02T05:05:00.845Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\EF\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "IntroToWebApi_E\\EF\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\EF\\AppDbContext.cs",
-              "RelativeToolTip": "IntroToWebApi_E\\EF\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Model\\UserProfile.cs",
+              "RelativeDocumentMoniker": "IntroToWebApi_E\\Model\\UserProfile.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Model\\UserProfile.cs",
+              "RelativeToolTip": "IntroToWebApi_E\\Model\\UserProfile.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwA0AAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T04:46:22.292Z",
+              "WhenOpened": "2026-12-02T05:22:27.383Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "20261123050503_AddColumnsToUser.cs",
-              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Migrations\\20261123050503_AddColumnsToUser.cs",
-              "RelativeDocumentMoniker": "IntroToWebApi_E\\Migrations\\20261123050503_AddColumnsToUser.cs",
-              "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Migrations\\20261123050503_AddColumnsToUser.cs",
-              "RelativeToolTip": "IntroToWebApi_E\\Migrations\\20261123050503_AddColumnsToUser.cs",
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\appsettings.json",
+              "RelativeDocumentMoniker": "IntroToWebApi_E\\appsettings.json",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\appsettings.json",
+              "RelativeToolTip": "IntroToWebApi_E\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T05:05:09.917Z",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-02T05:10:12.462Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "WeatherForecastController.cs",
-              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Controllers\\WeatherForecastController.cs",
-              "RelativeDocumentMoniker": "IntroToWebApi_E\\Controllers\\WeatherForecastController.cs",
-              "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Controllers\\WeatherForecastController.cs",
-              "RelativeToolTip": "IntroToWebApi_E\\Controllers\\WeatherForecastController.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAUwB0AAAAJAAAAAAAAAA==",
+              "Title": "20261202050626_UserProfileAdded.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Migrations\\20261202050626_UserProfileAdded.cs",
+              "RelativeDocumentMoniker": "IntroToWebApi_E\\Migrations\\20261202050626_UserProfileAdded.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Migrations\\20261202050626_UserProfileAdded.cs",
+              "RelativeToolTip": "IntroToWebApi_E\\Migrations\\20261202050626_UserProfileAdded.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T05:06:05.651Z"
+              "WhenOpened": "2026-12-02T05:07:56.35Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "20261123045338_InitialCreate.cs",
-              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Migrations\\20261123045338_InitialCreate.cs",
-              "RelativeDocumentMoniker": "IntroToWebApi_E\\Migrations\\20261123045338_InitialCreate.cs",
-              "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\Migrations\\20261123045338_InitialCreate.cs",
-              "RelativeToolTip": "IntroToWebApi_E\\Migrations\\20261123045338_InitialCreate.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\EF\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "IntroToWebApi_E\\EF\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\IntroToWebApi_E\\IntroToWebApi_E\\EF\\AppDbContext.cs",
+              "RelativeToolTip": "IntroToWebApi_E\\EF\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T04:54:23.464Z"
+              "WhenOpened": "2026-12-02T05:07:43.02Z",
+              "EditorCaption": ""
             }
           ]
         },

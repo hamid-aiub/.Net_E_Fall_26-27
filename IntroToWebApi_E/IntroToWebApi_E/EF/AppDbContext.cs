@@ -9,5 +9,6 @@ namespace IntroToWebApi_E.EF
         {
         }
         public DbSet<User> Users { get; set; }
+        public DbSet<UserProfile> Profiles { get; set; }
     }
 }

@@ -49,6 +49,51 @@ namespace IntroToWebApi_E.Migrations
 
                     b.ToTable("Users");
                 });
+
+            modelBuilder.Entity("IntroToWebApi_E.Model.UserProfile", b =>
+                {
+                    b.Property<Guid>("id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<string>("address")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("first_name")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("last_name")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("phone")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("id");
+
+                    b.HasIndex("UserId")
+                        .IsUnique();
+
+                    b.ToTable("profiles");
+                });
+
+            modelBuilder.Entity("IntroToWebApi_E.Model.UserProfile", b =>
+                {
+                    b.HasOne("IntroToWebApi_E.Model.User", "User")
+                        .WithOne("Profile")
+                        .HasForeignKey("IntroToWebApi_E.Model.UserProfile", "UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("IntroToWebApi_E.Model.User", b =>
+                {
+                    b.Navigation("Profile");
+                });
 #pragma warning restore 612, 618
         }
     }

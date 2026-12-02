@@ -21,5 +21,9 @@ namespace IntroToWebApi_E.Model
         public string? department { get; set; }
 
         public int? CreditCompleted { get; set; }
+
+        public UserProfile? Profile { get; set; }
+
+
     }
 }

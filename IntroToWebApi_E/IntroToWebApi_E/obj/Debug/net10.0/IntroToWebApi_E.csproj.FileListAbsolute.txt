@@ -211,3 +211,4 @@ C:\Users\teacher\source\repos\IntroToWebApi_E\IntroToWebApi_E\obj\Debug\net10.0\
 C:\Users\teacher\source\repos\IntroToWebApi_E\IntroToWebApi_E\obj\Debug\net10.0\IntroToWebApi_E.pdb
 C:\Users\teacher\source\repos\IntroToWebApi_E\IntroToWebApi_E\obj\Debug\net10.0\IntroToWebApi_E.genruntimeconfig.cache
 C:\Users\teacher\source\repos\IntroToWebApi_E\IntroToWebApi_E\obj\Debug\net10.0\ref\IntroToWebApi_E.dll
+C:\Users\teacher\source\repos\IntroToWebApi_E\IntroToWebApi_E\bin\Debug\net10.0\AutoMapper.dll

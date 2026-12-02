@@ -3,6 +3,10 @@ using Microsoft.AspNetCore.Mvc;
 using IntroToWebApi_E.EF;
 using IntroToWebApi_E.Model;
 using IntroToWebApi_E.Guard;
+using IntroToWebApi_E.DTOs;
+using AutoMapper;
+using IntroToWebApi_E.Mapper;
+using Microsoft.EntityFrameworkCore;
 
 namespace IntroToWebApi_E.Controllers
 {
@@ -11,24 +15,41 @@ namespace IntroToWebApi_E.Controllers
     public class UserController : ControllerBase
     {
         private readonly AppDbContext _context;
-        public UserController(AppDbContext context)
+        private readonly IMapper _mapper;
+        public UserController(AppDbContext context, IMapper mapper)
         {
             _context = context;
+            _mapper = mapper;
         }
 
         [HttpGet("")]
-        [SessionAuthorizer]
+        //[SessionAuthorizer]
         public IActionResult GetUsers()
         {
             var users = _context.Users.ToList();
-            return Ok(users);
+            var userDtos = new List<UserDto>();
+            foreach(var user in users)
+            {
+                var userDto = new UserDto
+                {
+                    id = user.id,
+                    email = user.email,
+                    department = user.department,
+                    CreditCompleted = user.CreditCompleted,
+                    
+                };
+                userDtos.Add(userDto);
+            }
+            return StatusCode(200, userDtos);
         }
 
         [HttpGet("{department}")]
         public IActionResult GetUsersByDepartment(string department)
         {
-            var users = _context.Users.Where(u => u.department == department).ToList();
-            return Ok(users);
+            var users = _context.Users.Include(p=>p.Profile).Where(u => u.department == department).ToList();
+            var userDtos =_mapper.Map<List<UserDto>>(users);
+            return Ok(userDtos);
+           
         }
 
         [HttpPost("")]
@@ -45,7 +66,7 @@ namespace IntroToWebApi_E.Controllers
         }
 
         [HttpPatch("{id}")]
-        public IActionResult UpdateUser(Guid id, User updatedUser)
+        public IActionResult UpdateUser(Guid id, UpdateUserDto updatedUser)
         {
             var user = _context.Users.FirstOrDefault(s => s.id == id);
             if (user == null)
@@ -79,7 +100,7 @@ namespace IntroToWebApi_E.Controllers
         }
 
         [HttpPost("login")]
-        public IActionResult Login([FromBody] User credentials)
+        public IActionResult Login(LoginDto credentials)
         { 
             var user = _context.Users.FirstOrDefault(u => u.email == credentials.email && u.password == credentials.password);
             if (user == null)
