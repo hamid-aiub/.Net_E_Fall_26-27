@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="Tier_E.BLL\Tier_E.BLL.csproj" />
+    <ProjectReference Include="Tier_E.DAL\Tier_E.DAL.csproj" />
+  </ItemGroup>
+
+	<ItemGroup>
+		<Compile Remove="Tier_E.BLL\**;Tier_E.DAL\**" />
+		<Content Remove="Tier_E.BLL\**;Tier_E.DAL\**" />
+		<EmbeddedResource Remove="Tier_E.BLL\**;Tier_E.DAL\**" />
+		<None Remove="Tier_E.BLL\**;Tier_E.DAL\**" />
+	</ItemGroup>
+
+</Project>

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Tier_E.BLL/Tier_E.BLL.csproj" />
+  <Project Path="Tier_E.csproj" />
+  <Project Path="Tier_E.DAL/Tier_E.DAL.csproj" />
+</Solution>

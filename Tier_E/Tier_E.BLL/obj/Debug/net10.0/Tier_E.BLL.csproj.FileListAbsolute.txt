@@ -1,0 +1,15 @@
+C:\Users\teacher\source\repos\Tier_E\Tier_E.BLL\bin\Debug\net10.0\Tier_E.BLL.deps.json
+C:\Users\teacher\source\repos\Tier_E\Tier_E.BLL\bin\Debug\net10.0\Tier_E.BLL.dll
+C:\Users\teacher\source\repos\Tier_E\Tier_E.BLL\bin\Debug\net10.0\Tier_E.BLL.pdb
+C:\Users\teacher\source\repos\Tier_E\Tier_E.BLL\bin\Debug\net10.0\Tier_E.DAL.dll
+C:\Users\teacher\source\repos\Tier_E\Tier_E.BLL\bin\Debug\net10.0\Tier_E.DAL.pdb
+C:\Users\teacher\source\repos\Tier_E\Tier_E.BLL\obj\Debug\net10.0\Tier_E.BLL.csproj.AssemblyReference.cache
+C:\Users\teacher\source\repos\Tier_E\Tier_E.BLL\obj\Debug\net10.0\Tier_E.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\teacher\source\repos\Tier_E\Tier_E.BLL\obj\Debug\net10.0\Tier_E.BLL.AssemblyInfoInputs.cache
+C:\Users\teacher\source\repos\Tier_E\Tier_E.BLL\obj\Debug\net10.0\Tier_E.BLL.AssemblyInfo.cs
+C:\Users\teacher\source\repos\Tier_E\Tier_E.BLL\obj\Debug\net10.0\Tier_E.BLL.csproj.CoreCompileInputs.cache
+C:\Users\teacher\source\repos\Tier_E\Tier_E.BLL\obj\Debug\net10.0\Tier_E.BLL.csproj.Up2Date
+C:\Users\teacher\source\repos\Tier_E\Tier_E.BLL\obj\Debug\net10.0\Tier_E.BLL.dll
+C:\Users\teacher\source\repos\Tier_E\Tier_E.BLL\obj\Debug\net10.0\refint\Tier_E.BLL.dll
+C:\Users\teacher\source\repos\Tier_E\Tier_E.BLL\obj\Debug\net10.0\Tier_E.BLL.pdb
+C:\Users\teacher\source\repos\Tier_E\Tier_E.BLL\obj\Debug\net10.0\ref\Tier_E.BLL.dll
